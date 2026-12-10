@@ -5,6 +5,8 @@ out/**
 .gitignore
 esbuild.js
 tsconfig.json
+.oxlintrc.json
+.oxfmtrc.json
 package-lock.json
 **/*.map
 **/*.ts

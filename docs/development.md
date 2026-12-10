@@ -10,6 +10,18 @@ npm run compile   # or `npm run watch`
 Press `F5` in VS Code to launch an Extension Development Host with the
 extension loaded.
 
+## Lint and format
+
+Linting uses [oxlint](https://oxc.rs/docs/guide/usage/linter) (`.oxlintrc.json`)
+and formatting uses [oxfmt](https://oxc.rs/docs/guide/usage/formatter)
+(`.oxfmtrc.json`):
+
+```bash
+npm run lint           # or `npm run lint:fix` to apply safe fixes
+npm run format         # rewrites files in place
+npm run format:check   # reports unformatted files without writing
+```
+
 ## Packaging and publishing
 
 The extension is bundled into a single `dist/extension.js` with esbuild
