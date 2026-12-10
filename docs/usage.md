@@ -4,7 +4,7 @@ The extension activates in JavaScript and TypeScript files (`.js`, `.jsx`,
 `.ts`, `.tsx`) and looks for ` ```mermaid ` fenced code blocks inside
 `/** ... */` JSDoc comments:
 
-```ts
+````ts
 /**
  * Processes an order.
  *
@@ -16,7 +16,7 @@ The extension activates in JavaScript and TypeScript files (`.js`, `.jsx`,
  * ```
  */
 export function processOrder(order) {}
-```
+````
 
 It also activates in Markdown files (`.md`), where it picks up every top-level
 ` ```mermaid ` (or `~~~mermaid`) fenced code block. A mermaid fence shown as an
@@ -45,7 +45,7 @@ If the file has more than one diagram, you are asked to pick one.
 ## How a diagram reaches mermaid.live
 
 1. The extension finds the ` ```mermaid ` fence (inside the JSDoc comment, or
-   directly in a Markdown file) and strips the leading ` * ` of each JSDoc line.
+   directly in a Markdown file) and strips the leading `*` of each JSDoc line.
 2. It wraps the source in the state object mermaid.live expects and compresses
    it with [pako](https://github.com/nodeca/pako).
 3. It opens `https://mermaid.live/edit#pako:<compressed-state>`. The
