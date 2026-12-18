@@ -69,7 +69,8 @@
     "lint:fix": "oxlint --fix",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "package": "npm run check-types && node esbuild.js --production"
+    "package": "npm run check-types && node esbuild.js --production",
+    "knip": "knip"
   },
   "dependencies": {
     "pako": "^2.1.0"
@@ -79,6 +80,7 @@
     "@types/pako": "^2.0.3",
     "@types/vscode": "^1.85.0",
     "esbuild": "^0.28.2",
+    "knip": "^6.56.2",
     "oxfmt": "0.79.0",
     "oxlint": "1.94.0",
     "typescript": "^5.4.0"
